@@ -35,3 +35,21 @@ Careful Nature
 - Curse  
 - Wish  
 - Payback  
+
+Doublade @ Leftovers  
+Ability: No Guard  
+EVs: 100 HP / 56 Atk / 100 Def / 252 Spe  
+Adamant Nature  
+- Toxic  
+- Shadow Claw  
+- Iron Defense  
+- Iron Head  
+
+Ampharos-Mega @ Ampharosite  
+Ability: Static  
+EVs: 252 HP / 56 Def / 200 SpA  
+Naive Nature  
+- Hidden Power  
+- Cotton Guard  
+- Discharge  
+- Heal Bell  
